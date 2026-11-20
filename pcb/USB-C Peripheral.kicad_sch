@@ -300,6 +300,172 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Morpho Symbols:D_TVS_Small"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "D"
+				(at 0 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "D_TVS_Small"
+				(at 0 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Bidirectional transient-voltage-suppression diode, small symbol"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "diode TVS thyrector"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "TO-???* *_Diode_* *SingleDiode* D_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "D_TVS_Small_0_1"
+				(polyline
+					(pts
+						(xy -1.27 1.016) (xy -1.27 -1.016) (xy 1.27 1.016) (xy 1.27 -1.016) (xy -1.27 1.016)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 0) (xy 1.27 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.508 1.016) (xy 0 1.016) (xy 0 -1.016) (xy -0.508 -1.016)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "D_TVS_Small_1_1"
+				(pin passive line
+					(at -2.54 0 0)
+					(length 1.27)
+					(name "A1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 2.54 0 180)
+					(length 1.27)
+					(name "A2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Morpho Symbols:GND"
 			(power global)
 			(pin_numbers
@@ -1725,6 +1891,12 @@
 		(uuid "33d18c6b-7219-46b2-83ab-edcfa46c9d00")
 	)
 	(junction
+		(at 177.8 105.41)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "370f6214-f2c9-451a-a735-5e4963feed9c")
+	)
+	(junction
 		(at 115.57 95.25)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -1735,6 +1907,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "59518810-a9c9-4587-a816-b846fbd15061")
+	)
+	(junction
+		(at 173.99 100.33)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "6291a2c3-4203-4227-87bb-9a5f5bbace31")
 	)
 	(junction
 		(at 170.18 90.17)
@@ -1749,22 +1927,34 @@
 		(uuid "7065b464-ec9b-4f39-a093-0cafded842e6")
 	)
 	(junction
+		(at 161.29 78.74)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "78efa5fe-ea94-4321-9302-caec6e971086")
+	)
+	(junction
 		(at 121.92 102.87)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "87990a6b-e6aa-4fcb-b7d1-283636a0c37f")
 	)
 	(junction
+		(at 163.83 100.33)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "89773063-d306-41ae-8332-0ecd80b18510")
+	)
+	(junction
+		(at 170.18 105.41)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "8ccd7d85-676f-4ed0-bade-07e3822447a6")
+	)
+	(junction
 		(at 161.29 87.63)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "e5e7700d-2902-491d-9141-6792c6c4a6da")
-	)
-	(junction
-		(at 161.29 78.74)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "f82c64c1-c3ba-4a4d-9f2f-2bf7156f0b46")
 	)
 	(junction
 		(at 115.57 102.87)
@@ -1784,7 +1974,7 @@
 	)
 	(wire
 		(pts
-			(xy 160.02 100.33) (xy 161.29 100.33)
+			(xy 160.02 100.33) (xy 163.83 100.33)
 		)
 		(stroke
 			(width 0)
@@ -1821,6 +2011,16 @@
 			(type default)
 		)
 		(uuid "11dc3188-2905-44c0-8bca-839d5cba1738")
+	)
+	(wire
+		(pts
+			(xy 170.18 105.41) (xy 160.02 105.41)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1d557cd9-a36c-45a6-b62d-974cf0f83218")
 	)
 	(wire
 		(pts
@@ -1884,6 +2084,16 @@
 	)
 	(wire
 		(pts
+			(xy 163.83 100.33) (xy 173.99 100.33)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2e8f37e8-a2b4-4920-aea1-de8c4a8385df")
+	)
+	(wire
+		(pts
 			(xy 90.17 102.87) (xy 90.17 96.52)
 		)
 		(stroke
@@ -1901,6 +2111,26 @@
 			(type default)
 		)
 		(uuid "36b88708-6652-4d74-b890-33ba9140e389")
+	)
+	(wire
+		(pts
+			(xy 177.8 105.41) (xy 170.18 105.41)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "44cc7843-7d5a-4626-85cb-d8bf35dc783f")
+	)
+	(wire
+		(pts
+			(xy 173.99 100.33) (xy 177.8 100.33)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4aa9606a-f7b9-41d2-a35d-4eac1bc9d1bb")
 	)
 	(wire
 		(pts
@@ -1971,6 +2201,16 @@
 			(type default)
 		)
 		(uuid "6ac059ff-1ea4-42f0-8c03-f60aac737a18")
+	)
+	(wire
+		(pts
+			(xy 168.91 80.01) (xy 168.91 78.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6d298704-82ba-497e-9030-08dbfd5935d3")
 	)
 	(wire
 		(pts
@@ -2054,6 +2294,16 @@
 	)
 	(wire
 		(pts
+			(xy 163.83 107.95) (xy 163.83 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "89a3710e-7d1e-4e1d-95d9-0dfa810cda01")
+	)
+	(wire
+		(pts
 			(xy 170.18 90.17) (xy 170.18 87.63)
 		)
 		(stroke
@@ -2071,6 +2321,16 @@
 			(type default)
 		)
 		(uuid "96ae914e-3eba-400e-9e98-f668c037531a")
+	)
+	(wire
+		(pts
+			(xy 161.29 78.74) (xy 162.56 78.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "995a91de-d649-4c64-9c89-24489a800e59")
 	)
 	(wire
 		(pts
@@ -2154,7 +2414,7 @@
 	)
 	(wire
 		(pts
-			(xy 161.29 105.41) (xy 160.02 105.41)
+			(xy 181.61 105.41) (xy 177.8 105.41)
 		)
 		(stroke
 			(width 0)
@@ -2171,6 +2431,16 @@
 			(type default)
 		)
 		(uuid "d402b759-b054-45d3-b88f-12f8ad3623b8")
+	)
+	(wire
+		(pts
+			(xy 163.83 100.33) (xy 163.83 102.87)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d956fde4-6ecf-4704-a1a7-28bac3f5d696")
 	)
 	(wire
 		(pts
@@ -2194,6 +2464,16 @@
 	)
 	(wire
 		(pts
+			(xy 168.91 78.74) (xy 167.64 78.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e4cb8a0d-9263-4758-aa74-4fd0a195e267")
+	)
+	(wire
+		(pts
 			(xy 86.36 85.09) (xy 86.36 113.03)
 		)
 		(stroke
@@ -2201,6 +2481,26 @@
 			(type default)
 		)
 		(uuid "eebd2efe-b163-43d4-8596-5fbcd0f878c2")
+	)
+	(wire
+		(pts
+			(xy 170.18 111.76) (xy 170.18 113.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f0144cff-dab6-430c-ba2a-eb2bf87ea9a9")
+	)
+	(wire
+		(pts
+			(xy 170.18 105.41) (xy 170.18 106.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f40d7c7d-a234-4cdd-8ba2-664f395c12a4")
 	)
 	(wire
 		(pts
@@ -2224,7 +2524,7 @@
 	)
 	(hierarchical_label "D-"
 		(shape input)
-		(at 161.29 100.33 0)
+		(at 177.8 100.33 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2235,7 +2535,7 @@
 	)
 	(hierarchical_label "D+"
 		(shape input)
-		(at 161.29 105.41 0)
+		(at 181.61 105.41 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2255,7 +2555,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "098d2348-2c2c-43bb-9b8e-57b7cf693ddb")
-		(property "Reference" "#PWR048"
+		(property "Reference" "#PWR052"
 			(at 102.87 110.49 0)
 			(hide yes)
 			(show_name no)
@@ -2315,43 +2615,326 @@
 		(instances
 			(project "MorphoDock"
 				(path "/9dbfaf57-8087-49b1-8ce1-965e14220037/16e83dd1-1311-4fa4-8c82-12212ffb81f2"
-					(reference "#PWR060")
+					(reference "#PWR073")
 					(unit 1)
 				)
 				(path "/9dbfaf57-8087-49b1-8ce1-965e14220037/19e9de1e-13dd-42b8-a047-9ccd5a86590e"
-					(reference "#PWR084")
+					(reference "#PWR0115")
 					(unit 1)
 				)
 				(path "/9dbfaf57-8087-49b1-8ce1-965e14220037/3340577b-5baf-4bda-a8e0-01d4c684d0af"
-					(reference "#PWR080")
+					(reference "#PWR0108")
 					(unit 1)
 				)
 				(path "/9dbfaf57-8087-49b1-8ce1-965e14220037/45ef9813-bd60-48d3-94ca-f7fdea2574c7"
-					(reference "#PWR064")
+					(reference "#PWR080")
 					(unit 1)
 				)
 				(path "/9dbfaf57-8087-49b1-8ce1-965e14220037/4daaa19d-9e3b-4c57-99ba-65bf84e584a7"
-					(reference "#PWR072")
+					(reference "#PWR094")
 					(unit 1)
 				)
 				(path "/9dbfaf57-8087-49b1-8ce1-965e14220037/b1a9496b-b0f7-4635-85b2-da1a9d7ccc0a"
-					(reference "#PWR068")
+					(reference "#PWR087")
 					(unit 1)
 				)
 				(path "/9dbfaf57-8087-49b1-8ce1-965e14220037/b2197c90-f7e4-4a53-8bdb-e71ad0d07366"
-					(reference "#PWR052")
+					(reference "#PWR059")
 					(unit 1)
 				)
 				(path "/9dbfaf57-8087-49b1-8ce1-965e14220037/b45733a5-1436-43ef-af29-c39dad7baf22"
-					(reference "#PWR076")
+					(reference "#PWR0101")
 					(unit 1)
 				)
 				(path "/9dbfaf57-8087-49b1-8ce1-965e14220037/c288934d-105b-4146-8de4-9f9ec9a3d70b"
-					(reference "#PWR056")
+					(reference "#PWR066")
 					(unit 1)
 				)
 				(path "/9dbfaf57-8087-49b1-8ce1-965e14220037/eb115ac5-1d47-4e46-bd47-b95bb6b6fec4"
-					(reference "#PWR048")
+					(reference "#PWR052")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Morpho Symbols:GND")
+		(at 163.83 109.22 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "0e34c85f-4dbc-4bce-b15c-8e49ef2ee385")
+		(property "Reference" "#PWR053"
+			(at 163.83 115.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 163.83 113.03 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 163.83 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 163.83 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 163.83 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "26287998-cb3f-40bf-a2a2-480c528f8931")
+		)
+		(instances
+			(project "MorphoDock"
+				(path "/9dbfaf57-8087-49b1-8ce1-965e14220037/16e83dd1-1311-4fa4-8c82-12212ffb81f2"
+					(reference "#PWR074")
+					(unit 1)
+				)
+				(path "/9dbfaf57-8087-49b1-8ce1-965e14220037/19e9de1e-13dd-42b8-a047-9ccd5a86590e"
+					(reference "#PWR0116")
+					(unit 1)
+				)
+				(path "/9dbfaf57-8087-49b1-8ce1-965e14220037/3340577b-5baf-4bda-a8e0-01d4c684d0af"
+					(reference "#PWR0109")
+					(unit 1)
+				)
+				(path "/9dbfaf57-8087-49b1-8ce1-965e14220037/45ef9813-bd60-48d3-94ca-f7fdea2574c7"
+					(reference "#PWR081")
+					(unit 1)
+				)
+				(path "/9dbfaf57-8087-49b1-8ce1-965e14220037/4daaa19d-9e3b-4c57-99ba-65bf84e584a7"
+					(reference "#PWR095")
+					(unit 1)
+				)
+				(path "/9dbfaf57-8087-49b1-8ce1-965e14220037/b1a9496b-b0f7-4635-85b2-da1a9d7ccc0a"
+					(reference "#PWR088")
+					(unit 1)
+				)
+				(path "/9dbfaf57-8087-49b1-8ce1-965e14220037/b2197c90-f7e4-4a53-8bdb-e71ad0d07366"
+					(reference "#PWR060")
+					(unit 1)
+				)
+				(path "/9dbfaf57-8087-49b1-8ce1-965e14220037/b45733a5-1436-43ef-af29-c39dad7baf22"
+					(reference "#PWR0102")
+					(unit 1)
+				)
+				(path "/9dbfaf57-8087-49b1-8ce1-965e14220037/c288934d-105b-4146-8de4-9f9ec9a3d70b"
+					(reference "#PWR067")
+					(unit 1)
+				)
+				(path "/9dbfaf57-8087-49b1-8ce1-965e14220037/eb115ac5-1d47-4e46-bd47-b95bb6b6fec4"
+					(reference "#PWR053")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Morpho Symbols:TestPoint")
+		(at 177.8 105.41 0)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp yes)
+		(uuid "16ef1849-f76d-4361-b607-c202250d8cd9")
+		(property "Reference" "TP8"
+			(at 176.022 106.172 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "D+"
+			(at 179.578 106.68 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Morpho Footprints:TP_SMD_1x1_1.7mm"
+			(at 182.88 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 182.88 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 177.8 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" ""
+			(at 177.8 105.41 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Type" ""
+			(at 177.8 105.41 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "N/A"
+			(at 177.8 105.41 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S3.3" ""
+			(at 177.8 105.41 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S4.1" ""
+			(at 177.8 105.41 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "9be36760-f3b1-482a-b0b2-7ff891f4f9e4")
+		)
+		(instances
+			(project "MorphoDock"
+				(path "/9dbfaf57-8087-49b1-8ce1-965e14220037/16e83dd1-1311-4fa4-8c82-12212ffb81f2"
+					(reference "TP17")
+					(unit 1)
+				)
+				(path "/9dbfaf57-8087-49b1-8ce1-965e14220037/19e9de1e-13dd-42b8-a047-9ccd5a86590e"
+					(reference "TP35")
+					(unit 1)
+				)
+				(path "/9dbfaf57-8087-49b1-8ce1-965e14220037/3340577b-5baf-4bda-a8e0-01d4c684d0af"
+					(reference "TP32")
+					(unit 1)
+				)
+				(path "/9dbfaf57-8087-49b1-8ce1-965e14220037/45ef9813-bd60-48d3-94ca-f7fdea2574c7"
+					(reference "TP20")
+					(unit 1)
+				)
+				(path "/9dbfaf57-8087-49b1-8ce1-965e14220037/4daaa19d-9e3b-4c57-99ba-65bf84e584a7"
+					(reference "TP26")
+					(unit 1)
+				)
+				(path "/9dbfaf57-8087-49b1-8ce1-965e14220037/b1a9496b-b0f7-4635-85b2-da1a9d7ccc0a"
+					(reference "TP23")
+					(unit 1)
+				)
+				(path "/9dbfaf57-8087-49b1-8ce1-965e14220037/b2197c90-f7e4-4a53-8bdb-e71ad0d07366"
+					(reference "TP11")
+					(unit 1)
+				)
+				(path "/9dbfaf57-8087-49b1-8ce1-965e14220037/b45733a5-1436-43ef-af29-c39dad7baf22"
+					(reference "TP29")
+					(unit 1)
+				)
+				(path "/9dbfaf57-8087-49b1-8ce1-965e14220037/c288934d-105b-4146-8de4-9f9ec9a3d70b"
+					(reference "TP14")
+					(unit 1)
+				)
+				(path "/9dbfaf57-8087-49b1-8ce1-965e14220037/eb115ac5-1d47-4e46-bd47-b95bb6b6fec4"
+					(reference "TP8")
 					(unit 1)
 				)
 			)
@@ -2368,7 +2951,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "1bffb345-a4cf-486e-8f18-65c32d93b76b")
-		(property "Reference" "D6"
+		(property "Reference" "D10"
 			(at 98.806 110.744 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2496,43 +3079,496 @@
 		(instances
 			(project "MorphoDock"
 				(path "/9dbfaf57-8087-49b1-8ce1-965e14220037/16e83dd1-1311-4fa4-8c82-12212ffb81f2"
-					(reference "D9")
+					(reference "D22")
 					(unit 1)
 				)
 				(path "/9dbfaf57-8087-49b1-8ce1-965e14220037/19e9de1e-13dd-42b8-a047-9ccd5a86590e"
-					(reference "D15")
+					(reference "D46")
 					(unit 1)
 				)
 				(path "/9dbfaf57-8087-49b1-8ce1-965e14220037/3340577b-5baf-4bda-a8e0-01d4c684d0af"
-					(reference "D14")
+					(reference "D42")
 					(unit 1)
 				)
 				(path "/9dbfaf57-8087-49b1-8ce1-965e14220037/45ef9813-bd60-48d3-94ca-f7fdea2574c7"
-					(reference "D10")
+					(reference "D26")
 					(unit 1)
 				)
 				(path "/9dbfaf57-8087-49b1-8ce1-965e14220037/4daaa19d-9e3b-4c57-99ba-65bf84e584a7"
-					(reference "D12")
+					(reference "D34")
 					(unit 1)
 				)
 				(path "/9dbfaf57-8087-49b1-8ce1-965e14220037/b1a9496b-b0f7-4635-85b2-da1a9d7ccc0a"
-					(reference "D11")
+					(reference "D30")
 					(unit 1)
 				)
 				(path "/9dbfaf57-8087-49b1-8ce1-965e14220037/b2197c90-f7e4-4a53-8bdb-e71ad0d07366"
-					(reference "D7")
+					(reference "D14")
 					(unit 1)
 				)
 				(path "/9dbfaf57-8087-49b1-8ce1-965e14220037/b45733a5-1436-43ef-af29-c39dad7baf22"
-					(reference "D13")
+					(reference "D38")
 					(unit 1)
 				)
 				(path "/9dbfaf57-8087-49b1-8ce1-965e14220037/c288934d-105b-4146-8de4-9f9ec9a3d70b"
-					(reference "D8")
+					(reference "D18")
 					(unit 1)
 				)
 				(path "/9dbfaf57-8087-49b1-8ce1-965e14220037/eb115ac5-1d47-4e46-bd47-b95bb6b6fec4"
-					(reference "D6")
+					(reference "D10")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Morpho Symbols:D_TVS_Small")
+		(at 165.1 78.74 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "1f6d41b9-1b5a-47b0-8c27-07c658feb632")
+		(property "Reference" "D7"
+			(at 165.1 76.708 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "TVS"
+			(at 165.1 81.026 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Morpho Footprints:D_SOD-882"
+			(at 165.1 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 165.1 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Bidirectional transient-voltage-suppression diode, small symbol"
+			(at 165.1 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "C54950730"
+			(at 165.1 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" ""
+			(at 165.1 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Type" ""
+			(at 165.1 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S3.3" ""
+			(at 165.1 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S4.1" ""
+			(at 165.1 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "1e5496ee-13cb-41fc-b7ae-e3ed963a7939")
+		)
+		(pin "2"
+			(uuid "b022fffc-78e3-42ff-ab9d-5ebdd89e6ea7")
+		)
+		(instances
+			(project "MorphoDock"
+				(path "/9dbfaf57-8087-49b1-8ce1-965e14220037/16e83dd1-1311-4fa4-8c82-12212ffb81f2"
+					(reference "D19")
+					(unit 1)
+				)
+				(path "/9dbfaf57-8087-49b1-8ce1-965e14220037/19e9de1e-13dd-42b8-a047-9ccd5a86590e"
+					(reference "D43")
+					(unit 1)
+				)
+				(path "/9dbfaf57-8087-49b1-8ce1-965e14220037/3340577b-5baf-4bda-a8e0-01d4c684d0af"
+					(reference "D39")
+					(unit 1)
+				)
+				(path "/9dbfaf57-8087-49b1-8ce1-965e14220037/45ef9813-bd60-48d3-94ca-f7fdea2574c7"
+					(reference "D23")
+					(unit 1)
+				)
+				(path "/9dbfaf57-8087-49b1-8ce1-965e14220037/4daaa19d-9e3b-4c57-99ba-65bf84e584a7"
+					(reference "D31")
+					(unit 1)
+				)
+				(path "/9dbfaf57-8087-49b1-8ce1-965e14220037/b1a9496b-b0f7-4635-85b2-da1a9d7ccc0a"
+					(reference "D27")
+					(unit 1)
+				)
+				(path "/9dbfaf57-8087-49b1-8ce1-965e14220037/b2197c90-f7e4-4a53-8bdb-e71ad0d07366"
+					(reference "D11")
+					(unit 1)
+				)
+				(path "/9dbfaf57-8087-49b1-8ce1-965e14220037/b45733a5-1436-43ef-af29-c39dad7baf22"
+					(reference "D35")
+					(unit 1)
+				)
+				(path "/9dbfaf57-8087-49b1-8ce1-965e14220037/c288934d-105b-4146-8de4-9f9ec9a3d70b"
+					(reference "D15")
+					(unit 1)
+				)
+				(path "/9dbfaf57-8087-49b1-8ce1-965e14220037/eb115ac5-1d47-4e46-bd47-b95bb6b6fec4"
+					(reference "D7")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Morpho Symbols:D_TVS_Small")
+		(at 170.18 109.22 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "310f15ab-6574-4ec6-91fc-d6ba815e21f6")
+		(property "Reference" "D9"
+			(at 168.148 109.22 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "TVS"
+			(at 172.466 109.22 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Morpho Footprints:D_SOD-882"
+			(at 170.18 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 170.18 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Bidirectional transient-voltage-suppression diode, small symbol"
+			(at 170.18 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "C54950730"
+			(at 170.18 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" ""
+			(at 170.18 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Type" ""
+			(at 170.18 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S3.3" ""
+			(at 170.18 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S4.1" ""
+			(at 170.18 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "bf5559b7-6ae2-4062-a68b-410d7576a30e")
+		)
+		(pin "2"
+			(uuid "836c468c-b2fb-42a7-aeb4-342b5d1aa464")
+		)
+		(instances
+			(project "MorphoDock"
+				(path "/9dbfaf57-8087-49b1-8ce1-965e14220037/16e83dd1-1311-4fa4-8c82-12212ffb81f2"
+					(reference "D21")
+					(unit 1)
+				)
+				(path "/9dbfaf57-8087-49b1-8ce1-965e14220037/19e9de1e-13dd-42b8-a047-9ccd5a86590e"
+					(reference "D45")
+					(unit 1)
+				)
+				(path "/9dbfaf57-8087-49b1-8ce1-965e14220037/3340577b-5baf-4bda-a8e0-01d4c684d0af"
+					(reference "D41")
+					(unit 1)
+				)
+				(path "/9dbfaf57-8087-49b1-8ce1-965e14220037/45ef9813-bd60-48d3-94ca-f7fdea2574c7"
+					(reference "D25")
+					(unit 1)
+				)
+				(path "/9dbfaf57-8087-49b1-8ce1-965e14220037/4daaa19d-9e3b-4c57-99ba-65bf84e584a7"
+					(reference "D33")
+					(unit 1)
+				)
+				(path "/9dbfaf57-8087-49b1-8ce1-965e14220037/b1a9496b-b0f7-4635-85b2-da1a9d7ccc0a"
+					(reference "D29")
+					(unit 1)
+				)
+				(path "/9dbfaf57-8087-49b1-8ce1-965e14220037/b2197c90-f7e4-4a53-8bdb-e71ad0d07366"
+					(reference "D13")
+					(unit 1)
+				)
+				(path "/9dbfaf57-8087-49b1-8ce1-965e14220037/b45733a5-1436-43ef-af29-c39dad7baf22"
+					(reference "D37")
+					(unit 1)
+				)
+				(path "/9dbfaf57-8087-49b1-8ce1-965e14220037/c288934d-105b-4146-8de4-9f9ec9a3d70b"
+					(reference "D17")
+					(unit 1)
+				)
+				(path "/9dbfaf57-8087-49b1-8ce1-965e14220037/eb115ac5-1d47-4e46-bd47-b95bb6b6fec4"
+					(reference "D9")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Morpho Symbols:GND")
+		(at 168.91 80.01 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "35d5fcb3-e3af-4db6-b790-d34691a190a1")
+		(property "Reference" "#PWR050"
+			(at 168.91 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 168.91 83.82 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 168.91 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 168.91 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 168.91 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "75838554-e6e1-4c20-8f7f-43fbd833e098")
+		)
+		(instances
+			(project "MorphoDock"
+				(path "/9dbfaf57-8087-49b1-8ce1-965e14220037/16e83dd1-1311-4fa4-8c82-12212ffb81f2"
+					(reference "#PWR071")
+					(unit 1)
+				)
+				(path "/9dbfaf57-8087-49b1-8ce1-965e14220037/19e9de1e-13dd-42b8-a047-9ccd5a86590e"
+					(reference "#PWR0113")
+					(unit 1)
+				)
+				(path "/9dbfaf57-8087-49b1-8ce1-965e14220037/3340577b-5baf-4bda-a8e0-01d4c684d0af"
+					(reference "#PWR0106")
+					(unit 1)
+				)
+				(path "/9dbfaf57-8087-49b1-8ce1-965e14220037/45ef9813-bd60-48d3-94ca-f7fdea2574c7"
+					(reference "#PWR078")
+					(unit 1)
+				)
+				(path "/9dbfaf57-8087-49b1-8ce1-965e14220037/4daaa19d-9e3b-4c57-99ba-65bf84e584a7"
+					(reference "#PWR092")
+					(unit 1)
+				)
+				(path "/9dbfaf57-8087-49b1-8ce1-965e14220037/b1a9496b-b0f7-4635-85b2-da1a9d7ccc0a"
+					(reference "#PWR085")
+					(unit 1)
+				)
+				(path "/9dbfaf57-8087-49b1-8ce1-965e14220037/b2197c90-f7e4-4a53-8bdb-e71ad0d07366"
+					(reference "#PWR057")
+					(unit 1)
+				)
+				(path "/9dbfaf57-8087-49b1-8ce1-965e14220037/b45733a5-1436-43ef-af29-c39dad7baf22"
+					(reference "#PWR099")
+					(unit 1)
+				)
+				(path "/9dbfaf57-8087-49b1-8ce1-965e14220037/c288934d-105b-4146-8de4-9f9ec9a3d70b"
+					(reference "#PWR064")
+					(unit 1)
+				)
+				(path "/9dbfaf57-8087-49b1-8ce1-965e14220037/eb115ac5-1d47-4e46-bd47-b95bb6b6fec4"
+					(reference "#PWR050")
 					(unit 1)
 				)
 			)
@@ -2738,7 +3774,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "3c68d17a-f7e6-4878-9dbf-121dbf207060")
-		(property "Reference" "R8"
+		(property "Reference" "R10"
 			(at 166.37 88.392 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2866,43 +3902,213 @@
 		(instances
 			(project "MorphoDock"
 				(path "/9dbfaf57-8087-49b1-8ce1-965e14220037/16e83dd1-1311-4fa4-8c82-12212ffb81f2"
-					(reference "R20")
+					(reference "R22")
 					(unit 1)
 				)
 				(path "/9dbfaf57-8087-49b1-8ce1-965e14220037/19e9de1e-13dd-42b8-a047-9ccd5a86590e"
-					(reference "R44")
+					(reference "R46")
 					(unit 1)
 				)
 				(path "/9dbfaf57-8087-49b1-8ce1-965e14220037/3340577b-5baf-4bda-a8e0-01d4c684d0af"
-					(reference "R40")
+					(reference "R42")
 					(unit 1)
 				)
 				(path "/9dbfaf57-8087-49b1-8ce1-965e14220037/45ef9813-bd60-48d3-94ca-f7fdea2574c7"
-					(reference "R24")
+					(reference "R26")
 					(unit 1)
 				)
 				(path "/9dbfaf57-8087-49b1-8ce1-965e14220037/4daaa19d-9e3b-4c57-99ba-65bf84e584a7"
-					(reference "R32")
+					(reference "R34")
 					(unit 1)
 				)
 				(path "/9dbfaf57-8087-49b1-8ce1-965e14220037/b1a9496b-b0f7-4635-85b2-da1a9d7ccc0a"
-					(reference "R28")
+					(reference "R30")
 					(unit 1)
 				)
 				(path "/9dbfaf57-8087-49b1-8ce1-965e14220037/b2197c90-f7e4-4a53-8bdb-e71ad0d07366"
-					(reference "R12")
+					(reference "R14")
 					(unit 1)
 				)
 				(path "/9dbfaf57-8087-49b1-8ce1-965e14220037/b45733a5-1436-43ef-af29-c39dad7baf22"
-					(reference "R36")
+					(reference "R38")
 					(unit 1)
 				)
 				(path "/9dbfaf57-8087-49b1-8ce1-965e14220037/c288934d-105b-4146-8de4-9f9ec9a3d70b"
-					(reference "R16")
+					(reference "R18")
 					(unit 1)
 				)
 				(path "/9dbfaf57-8087-49b1-8ce1-965e14220037/eb115ac5-1d47-4e46-bd47-b95bb6b6fec4"
-					(reference "R8")
+					(reference "R10")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Morpho Symbols:TestPoint")
+		(at 173.99 100.33 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp yes)
+		(uuid "4568f0bd-f0c7-4730-b089-dee0cacb6c6e")
+		(property "Reference" "TP7"
+			(at 175.768 99.568 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "D-"
+			(at 172.212 99.06 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Morpho Footprints:TP_SMD_1x1_1.7mm"
+			(at 168.91 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 168.91 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 173.99 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" ""
+			(at 173.99 100.33 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Type" ""
+			(at 173.99 100.33 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "N/A"
+			(at 173.99 100.33 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S3.3" ""
+			(at 173.99 100.33 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S4.1" ""
+			(at 173.99 100.33 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "77913c4b-dc00-41ca-ab2a-eae130c8f27d")
+		)
+		(instances
+			(project "MorphoDock"
+				(path "/9dbfaf57-8087-49b1-8ce1-965e14220037/16e83dd1-1311-4fa4-8c82-12212ffb81f2"
+					(reference "TP16")
+					(unit 1)
+				)
+				(path "/9dbfaf57-8087-49b1-8ce1-965e14220037/19e9de1e-13dd-42b8-a047-9ccd5a86590e"
+					(reference "TP34")
+					(unit 1)
+				)
+				(path "/9dbfaf57-8087-49b1-8ce1-965e14220037/3340577b-5baf-4bda-a8e0-01d4c684d0af"
+					(reference "TP31")
+					(unit 1)
+				)
+				(path "/9dbfaf57-8087-49b1-8ce1-965e14220037/45ef9813-bd60-48d3-94ca-f7fdea2574c7"
+					(reference "TP19")
+					(unit 1)
+				)
+				(path "/9dbfaf57-8087-49b1-8ce1-965e14220037/4daaa19d-9e3b-4c57-99ba-65bf84e584a7"
+					(reference "TP25")
+					(unit 1)
+				)
+				(path "/9dbfaf57-8087-49b1-8ce1-965e14220037/b1a9496b-b0f7-4635-85b2-da1a9d7ccc0a"
+					(reference "TP22")
+					(unit 1)
+				)
+				(path "/9dbfaf57-8087-49b1-8ce1-965e14220037/b2197c90-f7e4-4a53-8bdb-e71ad0d07366"
+					(reference "TP10")
+					(unit 1)
+				)
+				(path "/9dbfaf57-8087-49b1-8ce1-965e14220037/b45733a5-1436-43ef-af29-c39dad7baf22"
+					(reference "TP28")
+					(unit 1)
+				)
+				(path "/9dbfaf57-8087-49b1-8ce1-965e14220037/c288934d-105b-4146-8de4-9f9ec9a3d70b"
+					(reference "TP13")
+					(unit 1)
+				)
+				(path "/9dbfaf57-8087-49b1-8ce1-965e14220037/eb115ac5-1d47-4e46-bd47-b95bb6b6fec4"
+					(reference "TP7")
 					(unit 1)
 				)
 			)
@@ -3272,7 +4478,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "5c10873e-236e-4bbb-91ff-4e48fc6e4a59")
-		(property "Reference" "R11"
+		(property "Reference" "R13"
 			(at 105.41 111.252 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3389,43 +4595,43 @@
 		(instances
 			(project "MorphoDock"
 				(path "/9dbfaf57-8087-49b1-8ce1-965e14220037/16e83dd1-1311-4fa4-8c82-12212ffb81f2"
-					(reference "R23")
+					(reference "R25")
 					(unit 1)
 				)
 				(path "/9dbfaf57-8087-49b1-8ce1-965e14220037/19e9de1e-13dd-42b8-a047-9ccd5a86590e"
-					(reference "R47")
+					(reference "R49")
 					(unit 1)
 				)
 				(path "/9dbfaf57-8087-49b1-8ce1-965e14220037/3340577b-5baf-4bda-a8e0-01d4c684d0af"
-					(reference "R43")
+					(reference "R45")
 					(unit 1)
 				)
 				(path "/9dbfaf57-8087-49b1-8ce1-965e14220037/45ef9813-bd60-48d3-94ca-f7fdea2574c7"
-					(reference "R27")
+					(reference "R29")
 					(unit 1)
 				)
 				(path "/9dbfaf57-8087-49b1-8ce1-965e14220037/4daaa19d-9e3b-4c57-99ba-65bf84e584a7"
-					(reference "R35")
+					(reference "R37")
 					(unit 1)
 				)
 				(path "/9dbfaf57-8087-49b1-8ce1-965e14220037/b1a9496b-b0f7-4635-85b2-da1a9d7ccc0a"
-					(reference "R31")
+					(reference "R33")
 					(unit 1)
 				)
 				(path "/9dbfaf57-8087-49b1-8ce1-965e14220037/b2197c90-f7e4-4a53-8bdb-e71ad0d07366"
-					(reference "R15")
+					(reference "R17")
 					(unit 1)
 				)
 				(path "/9dbfaf57-8087-49b1-8ce1-965e14220037/b45733a5-1436-43ef-af29-c39dad7baf22"
-					(reference "R39")
+					(reference "R41")
 					(unit 1)
 				)
 				(path "/9dbfaf57-8087-49b1-8ce1-965e14220037/c288934d-105b-4146-8de4-9f9ec9a3d70b"
-					(reference "R19")
+					(reference "R21")
 					(unit 1)
 				)
 				(path "/9dbfaf57-8087-49b1-8ce1-965e14220037/eb115ac5-1d47-4e46-bd47-b95bb6b6fec4"
-					(reference "R11")
+					(reference "R13")
 					(unit 1)
 				)
 			)
@@ -3433,7 +4639,7 @@
 	)
 	(symbol
 		(lib_id "Morpho Symbols:TestPoint")
-		(at 161.29 78.74 270)
+		(at 161.29 78.74 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3442,8 +4648,8 @@
 		(in_pos_files yes)
 		(dnp yes)
 		(uuid "5d55965d-3fe0-4186-926a-b612c15a57e4")
-		(property "Reference" "TP5"
-			(at 162.814 76.962 90)
+		(property "Reference" "TP6"
+			(at 159.512 77.216 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3454,7 +4660,7 @@
 			)
 		)
 		(property "Value" "+5V"
-			(at 162.052 80.518 90)
+			(at 163.068 77.978 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3465,7 +4671,7 @@
 			)
 		)
 		(property "Footprint" "Morpho Footprints:TP_THT_1x1_2.54mm"
-			(at 161.29 83.82 0)
+			(at 166.37 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3476,7 +4682,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 161.29 83.82 0)
+			(at 166.37 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3558,43 +4764,43 @@
 		(instances
 			(project "MorphoDock"
 				(path "/9dbfaf57-8087-49b1-8ce1-965e14220037/16e83dd1-1311-4fa4-8c82-12212ffb81f2"
-					(reference "TP8")
+					(reference "TP15")
 					(unit 1)
 				)
 				(path "/9dbfaf57-8087-49b1-8ce1-965e14220037/19e9de1e-13dd-42b8-a047-9ccd5a86590e"
-					(reference "TP14")
+					(reference "TP33")
 					(unit 1)
 				)
 				(path "/9dbfaf57-8087-49b1-8ce1-965e14220037/3340577b-5baf-4bda-a8e0-01d4c684d0af"
-					(reference "TP13")
+					(reference "TP30")
 					(unit 1)
 				)
 				(path "/9dbfaf57-8087-49b1-8ce1-965e14220037/45ef9813-bd60-48d3-94ca-f7fdea2574c7"
-					(reference "TP9")
+					(reference "TP18")
 					(unit 1)
 				)
 				(path "/9dbfaf57-8087-49b1-8ce1-965e14220037/4daaa19d-9e3b-4c57-99ba-65bf84e584a7"
-					(reference "TP11")
+					(reference "TP24")
 					(unit 1)
 				)
 				(path "/9dbfaf57-8087-49b1-8ce1-965e14220037/b1a9496b-b0f7-4635-85b2-da1a9d7ccc0a"
-					(reference "TP10")
+					(reference "TP21")
 					(unit 1)
 				)
 				(path "/9dbfaf57-8087-49b1-8ce1-965e14220037/b2197c90-f7e4-4a53-8bdb-e71ad0d07366"
-					(reference "TP6")
+					(reference "TP9")
 					(unit 1)
 				)
 				(path "/9dbfaf57-8087-49b1-8ce1-965e14220037/b45733a5-1436-43ef-af29-c39dad7baf22"
-					(reference "TP12")
+					(reference "TP27")
 					(unit 1)
 				)
 				(path "/9dbfaf57-8087-49b1-8ce1-965e14220037/c288934d-105b-4146-8de4-9f9ec9a3d70b"
-					(reference "TP7")
+					(reference "TP12")
 					(unit 1)
 				)
 				(path "/9dbfaf57-8087-49b1-8ce1-965e14220037/eb115ac5-1d47-4e46-bd47-b95bb6b6fec4"
-					(reference "TP5")
+					(reference "TP6")
 					(unit 1)
 				)
 			)
@@ -3611,7 +4817,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "716c708c-71e6-4ed4-9b74-0eca588a0afc")
-		(property "Reference" "R9"
+		(property "Reference" "R11"
 			(at 166.37 93.726 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3739,43 +4945,43 @@
 		(instances
 			(project "MorphoDock"
 				(path "/9dbfaf57-8087-49b1-8ce1-965e14220037/16e83dd1-1311-4fa4-8c82-12212ffb81f2"
-					(reference "R21")
+					(reference "R23")
 					(unit 1)
 				)
 				(path "/9dbfaf57-8087-49b1-8ce1-965e14220037/19e9de1e-13dd-42b8-a047-9ccd5a86590e"
-					(reference "R45")
+					(reference "R47")
 					(unit 1)
 				)
 				(path "/9dbfaf57-8087-49b1-8ce1-965e14220037/3340577b-5baf-4bda-a8e0-01d4c684d0af"
-					(reference "R41")
+					(reference "R43")
 					(unit 1)
 				)
 				(path "/9dbfaf57-8087-49b1-8ce1-965e14220037/45ef9813-bd60-48d3-94ca-f7fdea2574c7"
-					(reference "R25")
+					(reference "R27")
 					(unit 1)
 				)
 				(path "/9dbfaf57-8087-49b1-8ce1-965e14220037/4daaa19d-9e3b-4c57-99ba-65bf84e584a7"
-					(reference "R33")
+					(reference "R35")
 					(unit 1)
 				)
 				(path "/9dbfaf57-8087-49b1-8ce1-965e14220037/b1a9496b-b0f7-4635-85b2-da1a9d7ccc0a"
-					(reference "R29")
+					(reference "R31")
 					(unit 1)
 				)
 				(path "/9dbfaf57-8087-49b1-8ce1-965e14220037/b2197c90-f7e4-4a53-8bdb-e71ad0d07366"
-					(reference "R13")
+					(reference "R15")
 					(unit 1)
 				)
 				(path "/9dbfaf57-8087-49b1-8ce1-965e14220037/b45733a5-1436-43ef-af29-c39dad7baf22"
-					(reference "R37")
+					(reference "R39")
 					(unit 1)
 				)
 				(path "/9dbfaf57-8087-49b1-8ce1-965e14220037/c288934d-105b-4146-8de4-9f9ec9a3d70b"
-					(reference "R17")
+					(reference "R19")
 					(unit 1)
 				)
 				(path "/9dbfaf57-8087-49b1-8ce1-965e14220037/eb115ac5-1d47-4e46-bd47-b95bb6b6fec4"
-					(reference "R9")
+					(reference "R11")
 					(unit 1)
 				)
 			)
@@ -3996,6 +5202,176 @@
 		)
 	)
 	(symbol
+		(lib_id "Morpho Symbols:D_TVS_Small")
+		(at 163.83 105.41 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "a453bd8e-d655-4822-a6a0-50f2e4346f91")
+		(property "Reference" "D8"
+			(at 161.798 105.41 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "TVS"
+			(at 166.116 105.41 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Morpho Footprints:D_SOD-882"
+			(at 163.83 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 163.83 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Bidirectional transient-voltage-suppression diode, small symbol"
+			(at 163.83 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "C54950730"
+			(at 163.83 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" ""
+			(at 163.83 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Type" ""
+			(at 163.83 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S3.3" ""
+			(at 163.83 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S4.1" ""
+			(at 163.83 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "46827a2e-5955-4fb8-971f-7c2bd6aa3dd3")
+		)
+		(pin "2"
+			(uuid "edfb396a-7dc7-4220-b02a-be9801630704")
+		)
+		(instances
+			(project "MorphoDock"
+				(path "/9dbfaf57-8087-49b1-8ce1-965e14220037/16e83dd1-1311-4fa4-8c82-12212ffb81f2"
+					(reference "D20")
+					(unit 1)
+				)
+				(path "/9dbfaf57-8087-49b1-8ce1-965e14220037/19e9de1e-13dd-42b8-a047-9ccd5a86590e"
+					(reference "D44")
+					(unit 1)
+				)
+				(path "/9dbfaf57-8087-49b1-8ce1-965e14220037/3340577b-5baf-4bda-a8e0-01d4c684d0af"
+					(reference "D40")
+					(unit 1)
+				)
+				(path "/9dbfaf57-8087-49b1-8ce1-965e14220037/45ef9813-bd60-48d3-94ca-f7fdea2574c7"
+					(reference "D24")
+					(unit 1)
+				)
+				(path "/9dbfaf57-8087-49b1-8ce1-965e14220037/4daaa19d-9e3b-4c57-99ba-65bf84e584a7"
+					(reference "D32")
+					(unit 1)
+				)
+				(path "/9dbfaf57-8087-49b1-8ce1-965e14220037/b1a9496b-b0f7-4635-85b2-da1a9d7ccc0a"
+					(reference "D28")
+					(unit 1)
+				)
+				(path "/9dbfaf57-8087-49b1-8ce1-965e14220037/b2197c90-f7e4-4a53-8bdb-e71ad0d07366"
+					(reference "D12")
+					(unit 1)
+				)
+				(path "/9dbfaf57-8087-49b1-8ce1-965e14220037/b45733a5-1436-43ef-af29-c39dad7baf22"
+					(reference "D36")
+					(unit 1)
+				)
+				(path "/9dbfaf57-8087-49b1-8ce1-965e14220037/c288934d-105b-4146-8de4-9f9ec9a3d70b"
+					(reference "D16")
+					(unit 1)
+				)
+				(path "/9dbfaf57-8087-49b1-8ce1-965e14220037/eb115ac5-1d47-4e46-bd47-b95bb6b6fec4"
+					(reference "D8")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Morpho Symbols:GND")
 		(at 144.78 127 0)
 		(unit 1)
@@ -4006,7 +5382,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c0271db0-5778-4f4d-9c73-8b6dbf6dd701")
-		(property "Reference" "#PWR050"
+		(property "Reference" "#PWR056"
 			(at 144.78 133.35 0)
 			(hide yes)
 			(show_name no)
@@ -4066,43 +5442,43 @@
 		(instances
 			(project "MorphoDock"
 				(path "/9dbfaf57-8087-49b1-8ce1-965e14220037/16e83dd1-1311-4fa4-8c82-12212ffb81f2"
-					(reference "#PWR062")
+					(reference "#PWR077")
 					(unit 1)
 				)
 				(path "/9dbfaf57-8087-49b1-8ce1-965e14220037/19e9de1e-13dd-42b8-a047-9ccd5a86590e"
-					(reference "#PWR086")
+					(reference "#PWR0119")
 					(unit 1)
 				)
 				(path "/9dbfaf57-8087-49b1-8ce1-965e14220037/3340577b-5baf-4bda-a8e0-01d4c684d0af"
-					(reference "#PWR082")
+					(reference "#PWR0112")
 					(unit 1)
 				)
 				(path "/9dbfaf57-8087-49b1-8ce1-965e14220037/45ef9813-bd60-48d3-94ca-f7fdea2574c7"
-					(reference "#PWR066")
+					(reference "#PWR084")
 					(unit 1)
 				)
 				(path "/9dbfaf57-8087-49b1-8ce1-965e14220037/4daaa19d-9e3b-4c57-99ba-65bf84e584a7"
-					(reference "#PWR074")
+					(reference "#PWR098")
 					(unit 1)
 				)
 				(path "/9dbfaf57-8087-49b1-8ce1-965e14220037/b1a9496b-b0f7-4635-85b2-da1a9d7ccc0a"
-					(reference "#PWR070")
+					(reference "#PWR091")
 					(unit 1)
 				)
 				(path "/9dbfaf57-8087-49b1-8ce1-965e14220037/b2197c90-f7e4-4a53-8bdb-e71ad0d07366"
-					(reference "#PWR054")
+					(reference "#PWR063")
 					(unit 1)
 				)
 				(path "/9dbfaf57-8087-49b1-8ce1-965e14220037/b45733a5-1436-43ef-af29-c39dad7baf22"
-					(reference "#PWR078")
+					(reference "#PWR0105")
 					(unit 1)
 				)
 				(path "/9dbfaf57-8087-49b1-8ce1-965e14220037/c288934d-105b-4146-8de4-9f9ec9a3d70b"
-					(reference "#PWR058")
+					(reference "#PWR070")
 					(unit 1)
 				)
 				(path "/9dbfaf57-8087-49b1-8ce1-965e14220037/eb115ac5-1d47-4e46-bd47-b95bb6b6fec4"
-					(reference "#PWR050")
+					(reference "#PWR056")
 					(unit 1)
 				)
 			)
@@ -4291,7 +5667,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c1a76774-7ab2-47be-b145-14132a8dd26f")
-		(property "Reference" "#PWR049"
+		(property "Reference" "#PWR055"
 			(at 137.16 133.35 0)
 			(hide yes)
 			(show_name no)
@@ -4351,43 +5727,156 @@
 		(instances
 			(project "MorphoDock"
 				(path "/9dbfaf57-8087-49b1-8ce1-965e14220037/16e83dd1-1311-4fa4-8c82-12212ffb81f2"
-					(reference "#PWR061")
+					(reference "#PWR076")
 					(unit 1)
 				)
 				(path "/9dbfaf57-8087-49b1-8ce1-965e14220037/19e9de1e-13dd-42b8-a047-9ccd5a86590e"
-					(reference "#PWR085")
+					(reference "#PWR0118")
 					(unit 1)
 				)
 				(path "/9dbfaf57-8087-49b1-8ce1-965e14220037/3340577b-5baf-4bda-a8e0-01d4c684d0af"
-					(reference "#PWR081")
+					(reference "#PWR0111")
 					(unit 1)
 				)
 				(path "/9dbfaf57-8087-49b1-8ce1-965e14220037/45ef9813-bd60-48d3-94ca-f7fdea2574c7"
-					(reference "#PWR065")
+					(reference "#PWR083")
 					(unit 1)
 				)
 				(path "/9dbfaf57-8087-49b1-8ce1-965e14220037/4daaa19d-9e3b-4c57-99ba-65bf84e584a7"
-					(reference "#PWR073")
+					(reference "#PWR097")
 					(unit 1)
 				)
 				(path "/9dbfaf57-8087-49b1-8ce1-965e14220037/b1a9496b-b0f7-4635-85b2-da1a9d7ccc0a"
-					(reference "#PWR069")
+					(reference "#PWR090")
 					(unit 1)
 				)
 				(path "/9dbfaf57-8087-49b1-8ce1-965e14220037/b2197c90-f7e4-4a53-8bdb-e71ad0d07366"
-					(reference "#PWR053")
+					(reference "#PWR062")
 					(unit 1)
 				)
 				(path "/9dbfaf57-8087-49b1-8ce1-965e14220037/b45733a5-1436-43ef-af29-c39dad7baf22"
-					(reference "#PWR077")
+					(reference "#PWR0104")
 					(unit 1)
 				)
 				(path "/9dbfaf57-8087-49b1-8ce1-965e14220037/c288934d-105b-4146-8de4-9f9ec9a3d70b"
-					(reference "#PWR057")
+					(reference "#PWR069")
 					(unit 1)
 				)
 				(path "/9dbfaf57-8087-49b1-8ce1-965e14220037/eb115ac5-1d47-4e46-bd47-b95bb6b6fec4"
-					(reference "#PWR049")
+					(reference "#PWR055")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Morpho Symbols:GND")
+		(at 170.18 113.03 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "c9b18f99-6fe6-474e-901d-d8cd8796ffad")
+		(property "Reference" "#PWR054"
+			(at 170.18 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 170.18 116.84 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 170.18 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 170.18 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 170.18 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e1b61b23-aa99-4605-a53b-ad73606b110e")
+		)
+		(instances
+			(project "MorphoDock"
+				(path "/9dbfaf57-8087-49b1-8ce1-965e14220037/16e83dd1-1311-4fa4-8c82-12212ffb81f2"
+					(reference "#PWR075")
+					(unit 1)
+				)
+				(path "/9dbfaf57-8087-49b1-8ce1-965e14220037/19e9de1e-13dd-42b8-a047-9ccd5a86590e"
+					(reference "#PWR0117")
+					(unit 1)
+				)
+				(path "/9dbfaf57-8087-49b1-8ce1-965e14220037/3340577b-5baf-4bda-a8e0-01d4c684d0af"
+					(reference "#PWR0110")
+					(unit 1)
+				)
+				(path "/9dbfaf57-8087-49b1-8ce1-965e14220037/45ef9813-bd60-48d3-94ca-f7fdea2574c7"
+					(reference "#PWR082")
+					(unit 1)
+				)
+				(path "/9dbfaf57-8087-49b1-8ce1-965e14220037/4daaa19d-9e3b-4c57-99ba-65bf84e584a7"
+					(reference "#PWR096")
+					(unit 1)
+				)
+				(path "/9dbfaf57-8087-49b1-8ce1-965e14220037/b1a9496b-b0f7-4635-85b2-da1a9d7ccc0a"
+					(reference "#PWR089")
+					(unit 1)
+				)
+				(path "/9dbfaf57-8087-49b1-8ce1-965e14220037/b2197c90-f7e4-4a53-8bdb-e71ad0d07366"
+					(reference "#PWR061")
+					(unit 1)
+				)
+				(path "/9dbfaf57-8087-49b1-8ce1-965e14220037/b45733a5-1436-43ef-af29-c39dad7baf22"
+					(reference "#PWR0103")
+					(unit 1)
+				)
+				(path "/9dbfaf57-8087-49b1-8ce1-965e14220037/c288934d-105b-4146-8de4-9f9ec9a3d70b"
+					(reference "#PWR068")
+					(unit 1)
+				)
+				(path "/9dbfaf57-8087-49b1-8ce1-965e14220037/eb115ac5-1d47-4e46-bd47-b95bb6b6fec4"
+					(reference "#PWR054")
 					(unit 1)
 				)
 			)
@@ -4405,7 +5894,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ce027580-761c-4bb5-88f7-ae15fd06b88f")
-		(property "Reference" "#PWR047"
+		(property "Reference" "#PWR051"
 			(at 90.17 87.63 0)
 			(hide yes)
 			(show_name no)
@@ -4465,43 +5954,43 @@
 		(instances
 			(project "MorphoDock"
 				(path "/9dbfaf57-8087-49b1-8ce1-965e14220037/16e83dd1-1311-4fa4-8c82-12212ffb81f2"
-					(reference "#PWR059")
+					(reference "#PWR072")
 					(unit 1)
 				)
 				(path "/9dbfaf57-8087-49b1-8ce1-965e14220037/19e9de1e-13dd-42b8-a047-9ccd5a86590e"
-					(reference "#PWR083")
+					(reference "#PWR0114")
 					(unit 1)
 				)
 				(path "/9dbfaf57-8087-49b1-8ce1-965e14220037/3340577b-5baf-4bda-a8e0-01d4c684d0af"
-					(reference "#PWR079")
+					(reference "#PWR0107")
 					(unit 1)
 				)
 				(path "/9dbfaf57-8087-49b1-8ce1-965e14220037/45ef9813-bd60-48d3-94ca-f7fdea2574c7"
-					(reference "#PWR063")
+					(reference "#PWR079")
 					(unit 1)
 				)
 				(path "/9dbfaf57-8087-49b1-8ce1-965e14220037/4daaa19d-9e3b-4c57-99ba-65bf84e584a7"
-					(reference "#PWR071")
+					(reference "#PWR093")
 					(unit 1)
 				)
 				(path "/9dbfaf57-8087-49b1-8ce1-965e14220037/b1a9496b-b0f7-4635-85b2-da1a9d7ccc0a"
-					(reference "#PWR067")
+					(reference "#PWR086")
 					(unit 1)
 				)
 				(path "/9dbfaf57-8087-49b1-8ce1-965e14220037/b2197c90-f7e4-4a53-8bdb-e71ad0d07366"
-					(reference "#PWR051")
+					(reference "#PWR058")
 					(unit 1)
 				)
 				(path "/9dbfaf57-8087-49b1-8ce1-965e14220037/b45733a5-1436-43ef-af29-c39dad7baf22"
-					(reference "#PWR075")
+					(reference "#PWR0100")
 					(unit 1)
 				)
 				(path "/9dbfaf57-8087-49b1-8ce1-965e14220037/c288934d-105b-4146-8de4-9f9ec9a3d70b"
-					(reference "#PWR055")
+					(reference "#PWR065")
 					(unit 1)
 				)
 				(path "/9dbfaf57-8087-49b1-8ce1-965e14220037/eb115ac5-1d47-4e46-bd47-b95bb6b6fec4"
-					(reference "#PWR047")
+					(reference "#PWR051")
 					(unit 1)
 				)
 			)
@@ -4518,7 +6007,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f9617dfb-fb50-48c4-a148-8dde7aa13219")
-		(property "Reference" "R10"
+		(property "Reference" "R12"
 			(at 113.792 99.06 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4635,43 +6124,43 @@
 		(instances
 			(project "MorphoDock"
 				(path "/9dbfaf57-8087-49b1-8ce1-965e14220037/16e83dd1-1311-4fa4-8c82-12212ffb81f2"
-					(reference "R22")
+					(reference "R24")
 					(unit 1)
 				)
 				(path "/9dbfaf57-8087-49b1-8ce1-965e14220037/19e9de1e-13dd-42b8-a047-9ccd5a86590e"
-					(reference "R46")
+					(reference "R48")
 					(unit 1)
 				)
 				(path "/9dbfaf57-8087-49b1-8ce1-965e14220037/3340577b-5baf-4bda-a8e0-01d4c684d0af"
-					(reference "R42")
+					(reference "R44")
 					(unit 1)
 				)
 				(path "/9dbfaf57-8087-49b1-8ce1-965e14220037/45ef9813-bd60-48d3-94ca-f7fdea2574c7"
-					(reference "R26")
+					(reference "R28")
 					(unit 1)
 				)
 				(path "/9dbfaf57-8087-49b1-8ce1-965e14220037/4daaa19d-9e3b-4c57-99ba-65bf84e584a7"
-					(reference "R34")
+					(reference "R36")
 					(unit 1)
 				)
 				(path "/9dbfaf57-8087-49b1-8ce1-965e14220037/b1a9496b-b0f7-4635-85b2-da1a9d7ccc0a"
-					(reference "R30")
+					(reference "R32")
 					(unit 1)
 				)
 				(path "/9dbfaf57-8087-49b1-8ce1-965e14220037/b2197c90-f7e4-4a53-8bdb-e71ad0d07366"
-					(reference "R14")
+					(reference "R16")
 					(unit 1)
 				)
 				(path "/9dbfaf57-8087-49b1-8ce1-965e14220037/b45733a5-1436-43ef-af29-c39dad7baf22"
-					(reference "R38")
+					(reference "R40")
 					(unit 1)
 				)
 				(path "/9dbfaf57-8087-49b1-8ce1-965e14220037/c288934d-105b-4146-8de4-9f9ec9a3d70b"
-					(reference "R18")
+					(reference "R20")
 					(unit 1)
 				)
 				(path "/9dbfaf57-8087-49b1-8ce1-965e14220037/eb115ac5-1d47-4e46-bd47-b95bb6b6fec4"
-					(reference "R10")
+					(reference "R12")
 					(unit 1)
 				)
 			)

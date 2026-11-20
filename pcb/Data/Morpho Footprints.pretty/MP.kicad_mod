@@ -8,7 +8,7 @@
 		(unlocked yes)
 		(layer "F.SilkS")
 		(hide yes)
-		(uuid "efcf8434-83b1-4a41-bf8f-659c745da7e5")
+		(uuid "a16fc8a1-772c-4a4e-9ca5-ff1ac1347779")
 		(effects
 			(font
 				(size 1 1)
@@ -21,7 +21,7 @@
 		(unlocked yes)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "bca61497-d8e2-4a7b-8c8f-9aef7cb80314")
+		(uuid "3523bfde-9fd0-439a-b114-2ea31fe2908b")
 		(effects
 			(font
 				(size 1 1)
@@ -34,7 +34,7 @@
 		(unlocked yes)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "a33112e1-0e89-40b7-870a-64f3e5ca1f18")
+		(uuid "3bf4c8ae-80c1-449b-9243-81bc1debaf31")
 		(effects
 			(font
 				(size 1 1)
@@ -47,7 +47,7 @@
 		(unlocked yes)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "4a3ec730-6b29-44da-a31a-7055b0664074")
+		(uuid "ca5eacc5-9128-4e8a-a6ae-95ceb060883e")
 		(effects
 			(font
 				(size 1 1)
@@ -60,7 +60,7 @@
 		(unlocked yes)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "8ea2f6f9-36f0-4c75-98e4-4a6688fad277")
+		(uuid "9ad2b1ea-420e-4c1d-a7ab-f8c6a835756d")
 		(effects
 			(font
 				(size 1 1)
@@ -73,7 +73,7 @@
 		(unlocked yes)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "3e2cf833-63ca-42f1-a5f5-4f171bb0b4bc")
+		(uuid "47a94a0d-3b06-458a-ab71-a4169584dce2")
 		(effects
 			(font
 				(size 1 1)
@@ -86,7 +86,7 @@
 		(unlocked yes)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "9eb55159-45cd-4162-b268-2f662a622e51")
+		(uuid "475b9059-f7f0-4b94-b8c5-ba5c331b22ad")
 		(effects
 			(font
 				(size 1 1)
@@ -99,7 +99,7 @@
 		(unlocked yes)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "9e4b9259-f028-4a80-b081-732b35609404")
+		(uuid "0574be91-321e-4ac9-8d29-253f4fad4f59")
 		(effects
 			(font
 				(size 1 1)
@@ -112,7 +112,7 @@
 		(unlocked yes)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "fc0a0300-a757-426b-8da2-9792aa9fb27d")
+		(uuid "ebce71eb-1e78-4d33-98c2-479addb8977f")
 		(effects
 			(font
 				(size 1 1)
@@ -129,7 +129,7 @@
 		(at 0 0 0)
 		(unlocked yes)
 		(layer "F.Fab")
-		(uuid "a46cf92d-86b5-4427-b517-93f575b7fcbc")
+		(uuid "64a8e462-3a6a-47ad-889d-cf9789703779")
 		(effects
 			(font
 				(size 1 1)
@@ -143,7 +143,7 @@
 		(drill 2.75)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
-		(uuid "710f9653-2a19-4c79-ac3a-b516ae519f50")
+		(uuid "08695221-aa53-4933-8d51-3c780c16759e")
 	)
 	(embedded_fonts no)
 )

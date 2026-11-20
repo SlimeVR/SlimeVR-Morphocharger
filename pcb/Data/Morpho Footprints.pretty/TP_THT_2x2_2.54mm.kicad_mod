@@ -6,10 +6,10 @@
 	(descr "Through hole straight pin header, 1x04, 2.54mm pitch, single row")
 	(tags "Through hole pin header THT 1x04 2.54mm single row")
 	(property "Reference" "REF**"
-		(at 0 -2.38 180)
+		(at 0 -2.38 0)
 		(layer "F.SilkS")
 		(hide yes)
-		(uuid "ed9ad4e4-2a61-4580-9fb5-0e868a351a48")
+		(uuid "bbfda147-ec4c-4e1e-8f4a-d5cab83f84f0")
 		(effects
 			(font
 				(size 1 1)
@@ -17,11 +17,11 @@
 			)
 		)
 	)
-	(property "Value" "M_USB_TP"
-		(at 0 10 180)
+	(property "Value" "USB Extra"
+		(at 0 10 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "13ea89b8-16f7-481a-be94-01e39ab934fa")
+		(uuid "07f6bd3e-d84e-47a6-a6f1-fb558b656f5a")
 		(effects
 			(font
 				(size 1 1)
@@ -30,10 +30,10 @@
 		)
 	)
 	(property "Datasheet" ""
-		(at 0 0 180)
+		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "91d5e24a-0b62-4510-92fc-a4fe501c1ca0")
+		(uuid "d38ac5f1-0641-43eb-a6df-5a22c76954a0")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -41,10 +41,10 @@
 		)
 	)
 	(property "Description" "Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)"
-		(at 0 0 180)
+		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "4f83abe9-f4f0-43d9-a54d-0a07ce89f593")
+		(uuid "10cac5f1-9b2e-41a6-83db-954e0439cc8b")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -52,10 +52,10 @@
 		)
 	)
 	(property "KiLib_Generator" "connector/pin_header_socket"
-		(at 0 0 180)
+		(at 0 0 0)
 		(layer "F.SilkS")
 		(hide yes)
-		(uuid "3f1b6841-00f4-4eac-92f1-4dfdd3a8d5d2")
+		(uuid "3283cf85-151c-4da2-b9f6-80e4591b9d91")
 		(effects
 			(font
 				(size 1 1)
@@ -68,7 +68,7 @@
 		(unlocked yes)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "3621f37e-51ce-4a23-888d-5de4e15e1a6b")
+		(uuid "8cd4ff7d-d18d-41de-9fd5-5f43b66f35db")
 		(effects
 			(font
 				(size 1 1)
@@ -81,7 +81,7 @@
 		(unlocked yes)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "c2afe311-8ff0-4513-897d-0b213a03b38a")
+		(uuid "124d3644-dae9-4cc5-819a-a77b0607c948")
 		(effects
 			(font
 				(size 1 1)
@@ -94,7 +94,7 @@
 		(unlocked yes)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "89d25ec9-7fe0-4d8c-a4d7-79e7cb4796d5")
+		(uuid "68f3cf9d-3c01-4605-9a32-5dedf1b38d72")
 		(effects
 			(font
 				(size 1 1)
@@ -107,7 +107,7 @@
 		(unlocked yes)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "81282f85-cfca-46f2-ae15-c970b69c1c09")
+		(uuid "e8199064-a238-4718-9df6-db247d1abaab")
 		(effects
 			(font
 				(size 1 1)
@@ -120,7 +120,7 @@
 		(unlocked yes)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "c3afb462-b4bd-49cd-88c9-81488fad560d")
+		(uuid "531fd772-3ad2-4974-8cb0-94cc183126a5")
 		(effects
 			(font
 				(size 1 1)
@@ -133,7 +133,7 @@
 		(unlocked yes)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "1f67dd18-d681-4819-8f6e-d1d3de12ab87")
+		(uuid "d2803490-6a65-4ccd-aa08-7c97cf4f1d66")
 		(effects
 			(font
 				(size 1 1)
@@ -142,14 +142,14 @@
 		)
 	)
 	(property ki_fp_filters "Connector*:*_1x??_*")
-	(sheetname "/")
-	(sheetfile "MorphoDock.kicad_sch")
+	(sheetname "/USB Extra 1/")
+	(sheetfile "USB Extra.kicad_sch")
 	(attr through_hole exclude_from_pos_files exclude_from_bom dnp)
 	(duplicate_pad_numbers_are_jumpers no)
 	(fp_text user "${REFERENCE}"
-		(at 0 0 180)
+		(at 0 0 0)
 		(layer "F.Fab")
-		(uuid "1984b5dd-7fe5-48dc-965b-e82bbb416fc2")
+		(uuid "143e534f-d44f-4500-b7bc-0ce927147ff4")
 		(effects
 			(font
 				(size 1 1)
@@ -163,7 +163,7 @@
 		(drill 1)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
-		(uuid "066eb5e7-8921-4c62-8365-4cd0cb6ce0b7")
+		(uuid "e6274161-5501-4f01-a8a3-443691499819")
 	)
 	(pad "2" thru_hole circle
 		(at 1.27 -1.27 90)
@@ -171,7 +171,7 @@
 		(drill 1)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
-		(uuid "86a9fb49-45a8-4b55-a4f4-8226caa23b81")
+		(uuid "6ba3eda5-29a9-4bdf-bbba-7946f2ebf45f")
 	)
 	(pad "3" thru_hole circle
 		(at -1.27 1.27 90)
@@ -179,7 +179,7 @@
 		(drill 1)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
-		(uuid "7638eaab-bbc0-4dd9-8574-562c0aebbfa1")
+		(uuid "366c870f-1d8d-40bf-99e9-3a39338afd6b")
 	)
 	(pad "4" thru_hole circle
 		(at 1.27 1.27 90)
@@ -187,7 +187,7 @@
 		(drill 1)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
-		(uuid "0a92f224-f69c-4d0d-b4b2-825711dd2585")
+		(uuid "efd0adf9-2e68-4121-841e-7353ba8d3d2d")
 	)
 	(embedded_fonts no)
 )

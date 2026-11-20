@@ -9,7 +9,7 @@
 		(at 0 -1.43 0)
 		(layer "F.SilkS")
 		(hide yes)
-		(uuid "57c556ea-4402-4bcb-a714-e8dfbc049c5e")
+		(uuid "5a22e026-a521-4591-8bd1-0979836ec61b")
 		(effects
 			(font
 				(size 1 1)
@@ -17,11 +17,11 @@
 			)
 		)
 	)
-	(property "Value" "10uF"
+	(property "Value" "220nF"
 		(at 0 1.43 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "6061731c-fa73-4fd7-9e42-bc774b5a332d")
+		(uuid "83554d77-d216-4718-b7f1-7c1e56ad8feb")
 		(effects
 			(font
 				(size 1 1)
@@ -33,7 +33,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "99b1a800-7d7c-4d62-8eae-54c7171d199e")
+		(uuid "2d0647c6-5ecc-4eff-9d31-2b031d0c593c")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -44,7 +44,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "087056ff-b337-4547-b044-db3e7839ed97")
+		(uuid "746d3a58-a484-4abf-9bad-e08ce72b8eff")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -55,7 +55,7 @@
 		(at 0 0 0)
 		(layer "F.SilkS")
 		(hide yes)
-		(uuid "abc5a7d0-ce76-4672-984c-5cbebd468d9f")
+		(uuid "5b0c9041-509d-4a2b-a793-db0d63f329dc")
 		(effects
 			(font
 				(size 1 1)
@@ -63,12 +63,12 @@
 			)
 		)
 	)
-	(property "MPN" "C19702"
+	(property "MPN" "C97857"
 		(at 0 0 0)
 		(unlocked yes)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "feec0d6c-c8d7-4abb-8507-d1071bf75c40")
+		(uuid "4559ce3a-ccde-4f4c-891a-6a6096e0aac7")
 		(effects
 			(font
 				(size 1 1)
@@ -81,7 +81,7 @@
 		(unlocked yes)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "7ca1c8d8-c7a4-4210-b521-f7e02614cfe1")
+		(uuid "8999da0c-1f14-45ba-aee0-54f0ae9c5cf0")
 		(effects
 			(font
 				(size 1 1)
@@ -94,7 +94,7 @@
 		(unlocked yes)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "d27c32a4-5f72-4537-a465-1aaa67b6d4f4")
+		(uuid "36f25118-c84e-4b15-beba-58f1f8e45388")
 		(effects
 			(font
 				(size 1 1)
@@ -107,7 +107,7 @@
 		(unlocked yes)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "46a78603-60cd-4fe7-8bf9-1825d8595860")
+		(uuid "b4e365cf-2125-4527-9aa0-d9806406ce96")
 		(effects
 			(font
 				(size 1 1)
@@ -120,7 +120,7 @@
 		(unlocked yes)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "55a011ab-b89a-465c-a8c9-c8f4ffbd829b")
+		(uuid "a5092bca-e227-4af6-9a24-46a67bbd9dfe")
 		(effects
 			(font
 				(size 1 1)
@@ -133,7 +133,7 @@
 		(unlocked yes)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "8691b124-3fe6-48ad-b426-50e119285af7")
+		(uuid "f2dd26ee-0d89-4f8e-ba40-c50ca029e0cb")
 		(effects
 			(font
 				(size 1 1)
@@ -142,8 +142,8 @@
 		)
 	)
 	(property ki_fp_filters "C_*")
-	(sheetname "/USB-C Slave 1/")
-	(sheetfile "USB-C Slave.kicad_sch")
+	(sheetname "/USB-C Peripheral 5/")
+	(sheetfile "USB-C Peripheral.kicad_sch")
 	(attr smd)
 	(duplicate_pad_numbers_are_jumpers no)
 	(fp_rect
@@ -155,12 +155,12 @@
 		)
 		(fill no)
 		(layer "F.Fab")
-		(uuid "dcba1dd9-3b61-430d-8a45-adeec8abbc3b")
+		(uuid "ce5bbf60-7f3f-4d75-9694-6d355df506b7")
 	)
 	(fp_text user "${REFERENCE}"
 		(at 0 0 0)
 		(layer "F.Fab")
-		(uuid "400933ed-812b-446c-83f8-f26fe617355a")
+		(uuid "056de184-2e85-465b-ac50-0e40c3e912d1")
 		(effects
 			(font
 				(size 0.4 0.4)
@@ -172,13 +172,13 @@
 		(at -0.7 0)
 		(size 0.7 1)
 		(layers "F.Cu" "F.Mask" "F.Paste")
-		(uuid "244aba02-41d2-44c5-95a4-85e4d527c4fa")
+		(uuid "c356af6b-e89a-4b77-8320-2ac0cd8b50f2")
 	)
 	(pad "2" smd rect
 		(at 0.7 0)
 		(size 0.7 1)
 		(layers "F.Cu" "F.Mask" "F.Paste")
-		(uuid "991fbaa0-176b-42b4-9b81-00598dab0b67")
+		(uuid "1cf9f15a-81a9-4d2a-9fb4-a23d6bca31dd")
 	)
 	(embedded_fonts no)
 	(embedded_files

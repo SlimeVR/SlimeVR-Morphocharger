@@ -549,7 +549,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "56fdba4b-48ea-404e-bb9f-bb3393d1a864")
-		(property "Reference" "#PWR091"
+		(property "Reference" "#PWR0127"
 			(at 128.27 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -609,11 +609,11 @@
 		(instances
 			(project "MorphoDock"
 				(path "/9dbfaf57-8087-49b1-8ce1-965e14220037/60c34116-db4a-4ada-b04e-a53a7624f50c"
-					(reference "#PWR093")
+					(reference "#PWR0129")
 					(unit 1)
 				)
 				(path "/9dbfaf57-8087-49b1-8ce1-965e14220037/b118b759-b3af-484f-9e8d-1d49b8601757"
-					(reference "#PWR091")
+					(reference "#PWR0127")
 					(unit 1)
 				)
 			)
@@ -722,7 +722,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d6ef4276-c758-498b-91c7-2cf5ae263f86")
-		(property "Reference" "#PWR090"
+		(property "Reference" "#PWR0126"
 			(at 133.35 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -782,11 +782,11 @@
 		(instances
 			(project "MorphoDock"
 				(path "/9dbfaf57-8087-49b1-8ce1-965e14220037/60c34116-db4a-4ada-b04e-a53a7624f50c"
-					(reference "#PWR092")
+					(reference "#PWR0128")
 					(unit 1)
 				)
 				(path "/9dbfaf57-8087-49b1-8ce1-965e14220037/b118b759-b3af-484f-9e8d-1d49b8601757"
-					(reference "#PWR090")
+					(reference "#PWR0126")
 					(unit 1)
 				)
 			)
