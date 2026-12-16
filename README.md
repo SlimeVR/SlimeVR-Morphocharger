@@ -1,7 +1,7 @@
-# SlimeVR Morpho Charger
+# SlimeVR Butterfly Dock
 Charging dock for SlimeVR Butterfly trackers. Ten tracker stations and a dongle port behind four cascaded USB hubs, so trackers charge and stay reachable over USB.
 
-![Morpho Charger PCB](images/morphocharger.png)
+![Butterfly Dock PCB](images/butterfly-dock.png)
 
 ## License
 The hardware design in [`pcb/`](pcb) (schematics, PCB layout, symbol and footprint libraries) is licensed under the

@@ -2,7 +2,7 @@ EEPROM_SIZE = 256
 
 VID = 0x1209
 PID = 0x7694
-PRODUCT = "SlimeVR Morpho Charger"
+PRODUCT = "SlimeVR Butterfly Dock"
 
 # Bit 1 = downstream port 1. P2-P4 feed the onboard CH334P hubs, P1 is the USB-A port
 DEVICE_REMOVABLE = 0b0001_1100

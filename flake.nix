@@ -1,5 +1,5 @@
 {
-  description = "SlimeVR Morpho Charger";
+  description = "SlimeVR Butterfly Dock";
 
   inputs.nixpkgs.url = "github:NixOS/nixpkgs/nixos-unstable";
 
